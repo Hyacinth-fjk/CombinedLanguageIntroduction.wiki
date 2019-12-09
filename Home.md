@@ -1,1 +1,1 @@
-[README](https://github.com/Hyacinth-fjk/CombinedLanguageIntroduction/blob/master/README.md)
+[查看README.md](https://github.com/Hyacinth-fjk/CombinedLanguageIntroduction/blob/master/README.md)
