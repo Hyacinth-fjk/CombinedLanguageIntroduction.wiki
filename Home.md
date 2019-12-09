@@ -1,1 +1,1 @@
-Welcome to the CombinedLanguageIntroduction wiki!
+[README](https://github.com/Hyacinth-fjk/CombinedLanguageIntroduction/blob/master/README.md)
